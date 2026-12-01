@@ -497,4 +497,33 @@ int main(){
   }
 
 
+
+#include<stdio.h>
+#define MAX 5
+int stack[MAX];
+int top= -1;
+void push(int x){
+    if(int top==MAX-1){
+printf("stack overflow");
+    }
+else{
+top++;
+stack[top]=x;
+}
+void pop(){
+    if(top== -1){
+printf("stack underflow");
+    }
+else{
+top--;
+}
+int main(){
+    push(1);
+    push(20);
+    push(30);
+    pop();
+return 0;
+}
+
+
   
