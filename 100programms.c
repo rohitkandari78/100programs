@@ -517,13 +517,6 @@ printf("stack underflow");
 else{
 top--;
 }
-int main(){
-    push(1);
-    push(20);
-    push(30);
-    pop();
-return 0;
-}
 
 
   
